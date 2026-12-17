@@ -44,9 +44,11 @@ Each one has an optional settings app. These use WinUI 3 and need more memory th
 
 ## What's next
 
-Ypo-Lite is not limited to the GUIPro rewrite. Ideas we are exploring:
+Ypo-Lite is not limited to the GUIPro rewrite. Ideas we are developing/exploring:
 
 - **Y-Plore**: a file explorer with low memory use.
+- **Y-Dit**: an advanced text editor with small footprint.
+- **Y-Code**: a light IDE (fusion between Y-Plore and Y-Dit).
 - **Y-Term**: a terminal-like companion for working on code, with Git commands, diffs and builds close at hand.
 
 These are directions, not promises: their scope may change, and there is no release date. Other tools may join them, as long as they follow the principles above.
